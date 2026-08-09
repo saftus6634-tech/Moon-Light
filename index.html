@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>One Page Website</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home">Bright Studio</a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#home">Home</a>
+          <a href="#features">Features</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="container hero-inner">
+          <div>
+            <p class="eyebrow">One page website</p>
+            <h1>Build a modern landing page with just HTML, CSS, and JavaScript.</h1>
+            <p>
+              Share your message, highlight your features, and collect messages with a contact form.
+              The layout scales cleanly from desktop down to mobile.
+            </p>
+            <a class="button" href="#contact">Get in touch</a>
+          </div>
+
+          <div class="hero-card">
+            <h2>Why choose this page?</h2>
+            <p>
+              A simple, polished single-page design that includes smooth navigation, responsive layout,
+              and a small JavaScript form handler for quick feedback.
+            </p>
+            <ul>
+              <li>Responsive layout</li>
+              <li>Accessible navigation</li>
+              <li>Clean UI and interaction</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="features container">
+        <div class="section-grid">
+          <article class="feature-card">
+            <h3>Fast setup</h3>
+            <p>One file for markup, one for styling, and one for interactivity keeps the page light.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Clear design</h3>
+            <p>A modern look with soft shadows, rounded cards, and strong typography for easy reading.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Easy customization</h3>
+            <p>Adjust colors, spacing, and content quickly to match your brand or project needs.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="about container">
+        <div class="about-inner">
+          <div>
+            <p class="eyebrow">About the page</p>
+            <h2>A compact one-page site for everyday use</h2>
+            <p>
+              This template is ideal for a small product landing page, personal profile, or app introduction.
+              It keeps the experience focused and easy to navigate.
+            </p>
+          </div>
+
+          <div class="about-stats">
+            <div>
+              <strong>1</strong>
+              <span>Page, no extra routes</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>Responsive and mobile-ready</span>
+            </div>
+            <div>
+              <strong>3 files</strong>
+              <span>HTML, CSS, JavaScript</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact container">
+        <div class="contact-inner">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>Send a quick message</h2>
+            <p>
+              Use the form to submit your name, email, and a short note. A friendly confirmation appears after sending.
+            </p>
+          </div>
+
+          <form id="contactForm" class="contact-form">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write a short message" required></textarea>
+
+            <button type="submit" class="button">Send message</button>
+            <p id="formMessage" class="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 Bright Studio. Crafted with HTML, CSS, and JavaScript.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
